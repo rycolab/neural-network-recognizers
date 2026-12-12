@@ -8,6 +8,8 @@ replicate the software environment it was developed in.
 
 The FLaRe benchmark, which contains the datasets for all formal languages used
 in our experiments, can be found [here](https://github.com/rycolab/flare).
+The datasets, trained models, and other artifacts can also be found on
+[Hugging Face](https://huggingface.co/datasets/bdusell/flare).
 
 Our experiments are fast enough that they can be run quite quickly even without
 GPUs. It takes only a couple hours or so to run all experiments on a scientific
